@@ -105,7 +105,8 @@ QR Code generated successfully as 'latest_service_qr.png'
 
 ```csv
 Date,Service Type,Cost
-2026-04-10,Oil Change,2500
+2026-04-20	Service	500.0
+2026-04-22	Next Level Serice	1000.0
 
 ```
 
